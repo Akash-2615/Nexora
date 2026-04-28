@@ -1,0 +1,21 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "myapplication-46c866cc",
+          "configurations": {
+            "web": "1:919902761382:web:a4df5e585b03bd0d91df67"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+name: nexora
+description: Nexora – Where Communities Come Alive
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_storage: ^13.3.0
+  firebase_messaging: ^16.2.0
+
+  # Google Sign-In
+  google_sign_in: ^5.4.4
+
+  # State Management
+  provider: ^6.1.2
+
+  # Navigation
+  go_router: ^17.2.2
+
+  # UI & Fonts
+  google_fonts: ^8.1.0
+  cached_network_image: ^3.3.1
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  lottie: ^3.1.0
+  flutter_staggered_animations: ^1.1.1
+  glassmorphism: ^3.0.0
+
+  # Media
+  image_picker: ^1.0.7
+
+  # Utilities
+  timeago: ^3.6.1
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  intl: ^0.20.2
+  flutter_local_notifications: ^21.0.0
+  path_provider: ^2.1.2
+  connectivity_plus: ^7.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+
+dependency_overrides:
+  google_sign_in_web: 0.10.2+1
